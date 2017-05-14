@@ -54,5 +54,7 @@
 
 ## 01_핵심 DOM 객체 소개
 * 여러개의 DOM 객체로 구성돼 있으며 각자의 고유 책임과 기능이 있음
-* Node - 노드를 다루는 기본 기능과 프로퍼티를 제공하며 노드 탐색, 조작시 사용
-* Document - 텍스트, 엘리먼트, 속성 노드를 생성시 사용
+* Node, Document, Element, Text, Attribute, HTMLDocument, HTMLElement
+
+## 02_Node 객체
+* 노드란 문서를 이루는 모든 요소를 통합하여 부르는 용어
